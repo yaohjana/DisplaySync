@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Preferences>
+  <ClassroomMode>true</ClassroomMode>
+  <ClassroomProfileVersion>1</ClassroomProfileVersion>
+  <StartAtLogin>true</StartAtLogin>
+  <ShowHelpers>true</ShowHelpers>
+  <RemindUnsynced>true</RemindUnsynced>
+  <SmartHide>true</SmartHide>
+  <StartupDelaySeconds>120</StartupDelaySeconds>
+  <StableSeconds>20</StableSeconds>
+</Preferences>

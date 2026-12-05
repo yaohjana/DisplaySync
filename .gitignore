@@ -1,0 +1,44 @@
+# Local releases, validation output, installed-app backups and machine reports.
+/artifacts/
+/dist/
+*.zip
+*.7z
+
+# Generated binaries. DisplayHelper.exe.config is source configuration and stays tracked.
+*.exe
+*.dll
+*.pdb
+**/bin/
+**/obj/
+
+# Runtime preferences and logs, never deployment templates.
+HelperSettings.xml
+HelperSettings.xml.*
+preferences-roundtrip.xml*
+classroom-settings.xml
+/DisplaySync1080/ClassroomDefaults.xml
+*.log
+*.log.*
+*.tmp
+
+# Local agent/editor configuration and credentials.
+.agents/
+.codex/
+.aws/
+.vs/
+.vscode/
+.idea/
+.env
+.env.*
+!.env.example
+*.user
+*.suo
+*.key
+*.pem
+*.pfx
+*.p12
+
+# Operating system files.
+Thumbs.db
+Desktop.ini
+.DS_Store

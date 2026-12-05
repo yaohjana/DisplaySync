@@ -1,0 +1,14 @@
+# Normalize text in Git; use Windows line endings for Windows runtime scripts.
+# This does not change encoding. Keep UTF-8 BOM in PowerShell files containing Chinese.
+* text=auto
+*.md text eol=lf
+*.cs text eol=crlf
+*.ps1 text eol=crlf
+*.cmd text eol=crlf
+*.bat text eol=crlf
+*.xml text eol=crlf
+*.config text eol=crlf
+*.manifest text eol=crlf
+*.txt text eol=crlf
+*.png binary
+*.ico binary
