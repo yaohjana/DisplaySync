@@ -4,6 +4,8 @@ Windows 教室螢幕校正工具，適用於一台電腦接 VGA 小螢幕與 HDM
 
 目前版本：**2.5.0**。Developed by Dennis.Z。
 
+授權：**GNU Affero General Public License v3.0 only（AGPL-3.0-only）**。
+
 ## 設計緣起
 
 教室裡的電腦螢幕與大電視，經常使用不同的預設解析度；若顯示模式又被設為「延伸」而非「複製」，兩個螢幕就會呈現不同的桌面範圍。老師操作電腦上課時，滑鼠游標可能移到另一個畫面，讓人一時找不到游標，也難以確認學生看到的內容是否與自己相同。
@@ -116,4 +118,16 @@ if ($process.ExitCode -ne 0) { throw "Helper tests failed; see $result" }
 
 - [完整使用與部署說明](DisplaySync1080/使用說明.txt)
 - [實機驗收清單](DisplaySync1080/Tests/驗收清單.md)
-- [建立 Private GitHub 儲存庫](docs/GITHUB_SETUP.md)
+- [GitHub 儲存庫設定與公開步驟](docs/GITHUB_SETUP.md)
+
+## 授權與原始碼
+
+Copyright (C) 2026 Dennis.Z。
+
+本專案採用 **GNU Affero General Public License，僅第 3 版**（SPDX：`AGPL-3.0-only`），不包含「或任何更新版本」的授權選項。完整條文見 [LICENSE](LICENSE)。除另有明示外，此授權適用於本儲存庫的專案原始碼、文件、圖示，以及本專案發布的 2.5.0 程式。
+
+你可以依授權條款使用、研究、修改及散布本程式，也可商業使用。散布程式或修改版本時，須遵守保留授權與著作權聲明、提供對應原始碼等要求；散布受此授權涵蓋的修改版本時，亦須依 AGPL v3 授權。若修改程式並讓使用者透過網路與該修改版本互動，須依第 13 條向這些使用者提供取得對應原始碼的機會。單純執行本機程式，不等於必須向全世界公開自己的資料或所有程式。
+
+本程式依授權條款提供，不附帶擔保，包括適售性或特定用途適用性的擔保。以上是摘要，實際權利與義務以 [AGPL v3 完整條文](https://spdx.org/licenses/AGPL-3.0-only.html) 為準。
+
+安裝包包含 `LICENSE.txt`、`授權與原始碼.txt`、C# 與 PowerShell 原始碼及建置腳本。2.5.0 的程式原始碼也可由 [v2.5.0 標籤](https://github.com/yaohjana/DisplaySync/tree/v2.5.0) 取得；授權聲明以本節及包內文件為準。

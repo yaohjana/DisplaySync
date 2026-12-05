@@ -1,6 +1,6 @@
 # 初次上傳到 Private GitHub 儲存庫
 
-本專案使用 Private 儲存庫：https://github.com/yaohjana/DisplaySync 。以下保留首次建立與上傳的操作流程；已有遠端與提交時，不需要重新建立儲存庫或重做首次初始化。
+本專案儲存庫：https://github.com/yaohjana/DisplaySync 。以下保留最初以 Private 建立與上傳的操作流程；已有遠端與提交時，不需要重新建立儲存庫或重做首次初始化。若要改為 Public，請參考文末步驟。
 
 ## 哪些檔案會上傳
 
@@ -35,7 +35,7 @@
 2. Repository name 填 `DisplaySync`。
 3. Description 可填「Windows 教室雙螢幕同步與 1080p 校正工具」。
 4. Visibility 務必選 **Private**。
-5. 不要勾選初始化 README；`.gitignore` 與 License 選 None。專案已備妥 README 與忽略規則，授權條款留待你決定。
+5. 不要勾選初始化 README；`.gitignore` 與 License 選 None。專案已備妥 README 與忽略規則，本專案的 LICENSE 已採用 AGPL-3.0-only，不要由網頁另產生不同授權版本。
 6. 按 Create repository，確認名稱旁顯示 **Private**。
 
 GitHub 建議匯入既有本機專案時使用空白儲存庫，以免初始化內容與本機歷史衝突。[官方上傳說明](https://docs.github.com/en/migrations/importing-source-code/using-the-command-line-to-import-source-code/adding-locally-hosted-code-to-github?platform=windows)
@@ -108,4 +108,17 @@ git push -u origin main
 
 以後需要分享可直接使用的安裝包時，再建立 Release 並將對應版本 ZIP 作為附件；不要對 ZIP 使用 `git add -f`。目前的原始碼需先建置，GitHub 自動產生的原始碼 ZIP 並不是安裝包。
 
-Private 設定可以在儲存庫設定中管理；目前維持 Private，不需改成 Public。[GitHub 可見性說明](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/managing-repository-settings/setting-repository-visibility)
+Private／Public 可在儲存庫設定中管理。[GitHub 可見性說明](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/managing-repository-settings/setting-repository-visibility)
+
+## 改為 Public 與 AGPL-3.0-only
+
+1. 確認根目錄的 LICENSE、README 授權聲明及安裝包內的 LICENSE.txt 均已備妥。
+2. AGPL-3.0-only 允許依條款使用、修改、散布及商業利用；提供程式時須遵守對應原始碼等義務。修改版供網路互動時也須遵守第 13 條。完整條文以 LICENSE 為準。
+3. 檢查所有提交紀錄的作者與信箱；公開會連同既有歷史、標籤及 Release 一起公開。只修改以後的 Git 作者信箱，不會移除先前提交中的信箱。
+4. 開啟儲存庫 Settings → General → Danger Zone → Change repository visibility，選擇 Public。
+5. 依 GitHub 畫面確認影響並輸入要求的儲存庫名稱，完成變更。
+6. 使用未登入的瀏覽器確認 README、LICENSE、原始碼與 Release 安裝包皆可取得。
+
+公開後，他人可能下載或 fork；之後改回 Private，不能收回已被他人取得的副本。已合法授出的 AGPL 權利也不能僅靠改回 Private 撤回。改為 Public 不會自動添加授權，因此 LICENSE 與明確的 only 版本聲明都需保留。
+
+參考：[GitHub 儲存庫可見性](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/managing-repository-settings/setting-repository-visibility)、[AGPL-3.0-only](https://spdx.org/licenses/AGPL-3.0-only.html)。
